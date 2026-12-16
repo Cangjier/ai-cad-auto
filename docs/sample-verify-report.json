@@ -1,0 +1,202 @@
+{
+  "url": "http://127.0.0.1:8001/",
+  "outDir": "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots",
+  "checks": [
+    {
+      "name": "页面加载且模型已渲染",
+      "ok": true,
+      "detail": "{\"drawCalls\":1,\"triangles\":8332,\"uploadedMeshes\":1,\"background\":[1,1,1]}"
+    },
+    {
+      "name": "画布无错误",
+      "ok": true,
+      "detail": "error=null pxerror=null"
+    },
+    {
+      "name": "内核渲染后端为 webgl2",
+      "ok": true,
+      "detail": "webgl2"
+    },
+    {
+      "name": "WebGL 上下文只创建一次",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "上下文创建点在内核 /kernel/render/webgl.ts",
+      "ok": true,
+      "detail": "at WebGL2Renderer.initialize (http://127.0.0.1:8001/kernel/render/webgl.ts:463:29)"
+    },
+    {
+      "name": "web 包 app.js 不在内核帧之前直接取上下文",
+      "ok": true,
+      "detail": "at HTMLCanvasElement.getContext (<anonymous>:6:118) | at WebGL2Renderer.initialize (http://127.0.0.1:8001/kernel/render/webgl.ts:463:29) | at createRenderer (http://127.0.0.1:8001/kernel/render/renderer.ts:463:19) | at createCanvasRenderer (http://127.0.0.1:8001/kernel/render/renderer.ts:476:17) | at http://127.0.0.1:8001/assets/app.js:9:58350"
+    },
+    {
+      "name": "上下文属性 alpha:false / premultipliedAlpha:false / preserveDrawingBuffer:true",
+      "ok": true,
+      "detail": "{\"alpha\":false,\"premultipliedAlpha\":false,\"preserveDrawingBuffer\":true}"
+    },
+    {
+      "name": "内核 capturePixels 返回整帧 RGBA",
+      "ok": true,
+      "detail": "len=2178432 expected=2178432"
+    },
+    {
+      "name": "内核回读画面非空（模型可见）",
+      "ok": true,
+      "detail": "nonWhite=0.16060"
+    },
+    {
+      "name": "vertical: 逐 5° 旋转 360° 每步等角",
+      "ok": true,
+      "detail": "maxStep=5.000000°"
+    },
+    {
+      "name": "vertical: 360° 后回到起始姿态",
+      "ok": true,
+      "detail": "end={\"yaw\":0.7853981633974476,\"pitch\":0.5235987755982979,\"roll\":-1.1657341758564144e-15}"
+    },
+    {
+      "name": "vertical: 各角度画面均有模型",
+      "ok": true,
+      "detail": "nonWhite∈[0.1606, 0.17807]"
+    },
+    {
+      "name": "horizontal: 逐 5° 旋转 360° 每步等角",
+      "ok": true,
+      "detail": "maxStep=5.000000°"
+    },
+    {
+      "name": "horizontal: 360° 后回到起始姿态",
+      "ok": true,
+      "detail": "end={\"yaw\":0.7853981633974451,\"pitch\":0.5235987755982984,\"roll\":-2.4424906541753444e-15}"
+    },
+    {
+      "name": "horizontal: 各角度画面均有模型",
+      "ok": true,
+      "detail": "nonWhite∈[0.11214, 0.16061]"
+    },
+    {
+      "name": "左键拖动经 DOM 事件驱动内核旋转",
+      "ok": true,
+      "detail": "top=canvas#view. Δ=1.2110 rad"
+    },
+    {
+      "name": "无未捕获页面异常",
+      "ok": true,
+      "detail": "0"
+    }
+  ],
+  "rotation": {
+    "vertical": {
+      "start": {
+        "yaw": 0.7853981633974483,
+        "pitch": 0.5235987755982988,
+        "roll": 0
+      },
+      "end": {
+        "yaw": 0.7853981633974476,
+        "pitch": 0.5235987755982979,
+        "roll": -1.1657341758564144e-15
+      },
+      "maxStepDeg": 5.000000000000138,
+      "ratios": [
+        {
+          "deg": 90,
+          "nonWhite": 0.17807
+        },
+        {
+          "deg": 180,
+          "nonWhite": 0.16061
+        },
+        {
+          "deg": 270,
+          "nonWhite": 0.1778
+        },
+        {
+          "deg": 360,
+          "nonWhite": 0.1606
+        }
+      ],
+      "shots": [
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-090deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-180deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-270deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-360deg.png"
+      ]
+    },
+    "horizontal": {
+      "start": {
+        "yaw": 0.7853981633974476,
+        "pitch": 0.5235987755982979,
+        "roll": -1.1657341758564144e-15
+      },
+      "end": {
+        "yaw": 0.7853981633974451,
+        "pitch": 0.5235987755982984,
+        "roll": -2.4424906541753444e-15
+      },
+      "maxStepDeg": 5.000000000000284,
+      "ratios": [
+        {
+          "deg": 90,
+          "nonWhite": 0.11214
+        },
+        {
+          "deg": 180,
+          "nonWhite": 0.16061
+        },
+        {
+          "deg": 270,
+          "nonWhite": 0.11256
+        },
+        {
+          "deg": 360,
+          "nonWhite": 0.1606
+        }
+      ],
+      "shots": [
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\horizontal-090deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\horizontal-180deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\horizontal-270deg.png",
+        "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\horizontal-360deg.png"
+      ]
+    }
+  },
+  "mouseDrag": {
+    "topElement": "canvas#view.",
+    "before": {
+      "yaw": 0.7853981633974451,
+      "pitch": 0.5235987755982984,
+      "roll": -2.4424906541753444e-15
+    },
+    "after": {
+      "yaw": 1.5580011278473653,
+      "pitch": 0.5513281091373378,
+      "roll": 0.4106369593020479
+    },
+    "moved": 1.21096925729101
+  },
+  "getContextCalls": [
+    {
+      "id": "webgl2",
+      "attrs": {
+        "alpha": false,
+        "premultipliedAlpha": false,
+        "preserveDrawingBuffer": true
+      },
+      "stack": "Error\n    at HTMLCanvasElement.getContext (<anonymous>:6:118)\n    at WebGL2Renderer.initialize (http://127.0.0.1:8001/kernel/render/webgl.ts:463:29)\n    at createRenderer (http://127.0.0.1:8001/kernel/render/renderer.ts:463:19)\n    at createCanvasRenderer (http://127.0.0.1:8001/kernel/render/renderer.ts:476:17)\n    at http://127.0.0.1:8001/assets/app.js:9:58350"
+    }
+  ],
+  "capture": {
+    "len": 2178432,
+    "expected": 2178432,
+    "nonWhite": 0.1605999177389976
+  },
+  "jsErrors": [],
+  "shots": [
+    "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-090deg.png",
+    "C:\\Users\\moodlee_106895394698\\.dsh\\workspaces\\work-3\\ai-cad\\tmp\\viewport-shots\\vertical-270deg.png"
+  ]
+}
