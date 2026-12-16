@@ -62,6 +62,13 @@ node tools/verify-browser.mjs --url http://127.0.0.1:8001/ --out <输出目录> 
   左下角坐标三轴由 Z 向上连续转到 Z 向下（模型倒置），NX 不在过极点时把画面绕视线翻回正立；
   ai-cad 采用同样的自由旋转（相机带 `roll`），见 ai-cad 分支 `feat/viewport-nx-kernel-render`。
 
+证据截图在 `docs/evidence/`：
+
+- `nx-before.png` / `nx-after-first-drag.png` / `nx-after-second-drag.png`：NX 中键竖直拖动前、第一次后、
+  第二次后的画面（三角色坐标轴显示 Z 从上翻到下，无翻面回弹）；
+- `ai-cad-vertical-090deg.png` / `-180deg.png` / `-270deg.png` / `-360deg.png`：ai-cad 竖直旋转
+  90°/180°/270°/360° 的视口截图（180° 时模型自然倒置，360° 回到初始朝向）。
+
 ## 许可
 
 工具代码仅用于本次任务验收，可自由修改复用。
